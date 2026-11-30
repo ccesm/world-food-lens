@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:43:19Z",
+  "generatedAt": "2026-11-30T19:31:11Z",
   "maps": {
     "shortTerm": {
       "period": "2026-11-11",
@@ -122,8 +122,8 @@
     }
   },
   "status": "ok",
-  "fetchedAt": "2026-11-29T15:43:19Z",
-  "lastAttemptAt": "2026-11-29T15:43:19Z",
+  "fetchedAt": "2026-11-30T19:31:11Z",
+  "lastAttemptAt": "2026-11-30T19:31:11Z",
   "source": {
     "name": "Copernicus Emergency Management Service / Global Drought Observatory",
     "url": "https://drought.emergency.copernicus.eu/tumbo/gdo/map/",
@@ -132,7 +132,7 @@
   },
   "periodVerified": false,
   "periodVerification": {
-    "checkedAt": "2026-11-29T15:43:21Z",
+    "checkedAt": "2026-11-30T19:31:14Z",
     "sourceUrl": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.1.1",
     "reason": "availability-metadata-invalid",
     "error": "GDO interval end does not align with its advertised timestep"
@@ -150,14 +150,14 @@
       "publishedAt": null
     },
     "attempt": {
-      "checkedAt": "2026-11-29T15:43:19Z",
+      "checkedAt": "2026-11-30T19:31:11Z",
       "retrieval": "ok",
       "format": "passed",
       "semantic": "passed",
       "reason": null
     },
     "accepted": {
-      "fetchedAt": "2026-11-29T15:43:19Z",
+      "fetchedAt": "2026-11-30T19:31:11Z",
       "format": "passed",
       "semantic": "passed",
       "period": "unverified"
@@ -170,7 +170,7 @@
     },
     "extensions": {
       "periodVerification": {
-        "checkedAt": "2026-11-29T15:43:21Z",
+        "checkedAt": "2026-11-30T19:31:14Z",
         "sourceUrl": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.1.1",
         "reason": "availability-metadata-invalid",
         "error": "GDO interval end does not align with its advertised timestep"
