@@ -4,7 +4,7 @@
   "sentEventIds": [
     "evt-6e8d91635e5f02c5"
   ],
-  "lastCheckedAt": "2026-11-30T19:32:45Z",
+  "lastCheckedAt": "2026-12-02T03:07:31Z",
   "deliveredEpisodes": {
     "episode-5ecd79ba4449ef3bc210618d1efe1166": "red"
   },
@@ -15,16 +15,16 @@
   "healthStates": {
     "weather": "current",
     "drought": "unverified",
-    "soil": "current",
-    "fao": "current",
-    "costs": "current",
-    "enso": "current",
+    "soil": "awaiting",
+    "fao": "awaiting",
+    "costs": "insufficient",
+    "enso": "insufficient",
     "calendar": "unknown"
   },
   "latestRelease": {
-    "releaseId": "release-43f5e975107db3ce8458a4a5c5e5adb8f498a386d3a5a7007563afd85b31766a",
-    "dataRevision": "393b8aa2fca64462ee3b9a2513452df5e176a31c",
-    "snapshotSha256": "aa2f7f52c2f3658cbf81ab98691ae5ff0d979d712a6646d7619bf912f8ba02dd"
+    "releaseId": "release-94808c79d084b1b3ac2e1204f18cae0b7d54e981c97b3085ebd8874786e71e26",
+    "dataRevision": "7d1400c0ef6d8996f2e7799d6a12652e9ef65875",
+    "snapshotSha256": "865ebd23ffccac9997a785fc1fceb0cabe28bae784fcacf64dab29a6ba3ef4a5"
   },
   "lastAttemptRelease": {
     "releaseId": "release-7496b831ac27b195b85991b75c53ece0b11611a6df1773abeae93cb904face5a",
@@ -32,8 +32,8 @@
     "snapshotSha256": "d2a23d12dd80794088c865ab60622e3e35bbbd318b918547e27c1d0a8f309f19"
   },
   "lastProcessedRelease": {
-    "releaseId": "release-43f5e975107db3ce8458a4a5c5e5adb8f498a386d3a5a7007563afd85b31766a",
-    "dataRevision": "393b8aa2fca64462ee3b9a2513452df5e176a31c",
-    "snapshotSha256": "aa2f7f52c2f3658cbf81ab98691ae5ff0d979d712a6646d7619bf912f8ba02dd"
+    "releaseId": "release-94808c79d084b1b3ac2e1204f18cae0b7d54e981c97b3085ebd8874786e71e26",
+    "dataRevision": "7d1400c0ef6d8996f2e7799d6a12652e9ef65875",
+    "snapshotSha256": "865ebd23ffccac9997a785fc1fceb0cabe28bae784fcacf64dab29a6ba3ef4a5"
   }
 }
