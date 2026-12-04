@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:51:31Z",
+  "generatedAt": "2026-12-04T15:05:37Z",
   "maps": {
     "shortTerm": {
       "period": "2026-11-11",
@@ -27,8 +27,8 @@
       "productPeriodVerified": false
     },
     "impactRisk": {
-      "period": "2026-11-01",
-      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=rdria&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-11-01",
+      "period": "2026-11-11",
+      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=rdria&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-11-11",
       "layer": "rdria",
       "title": "Risk of Drought Impact for Agriculture",
       "periodBasis": "wms-service-example",
@@ -122,8 +122,8 @@
     }
   },
   "status": "ok",
-  "fetchedAt": "2026-12-03T07:51:31Z",
-  "lastAttemptAt": "2026-12-03T07:51:31Z",
+  "fetchedAt": "2026-12-04T15:05:37Z",
+  "lastAttemptAt": "2026-12-04T15:05:37Z",
   "source": {
     "name": "Copernicus Emergency Management Service / Global Drought Observatory",
     "url": "https://drought.emergency.copernicus.eu/tumbo/gdo/map/",
@@ -132,7 +132,7 @@
   },
   "periodVerified": false,
   "periodVerification": {
-    "checkedAt": "2026-12-03T07:51:34Z",
+    "checkedAt": "2026-12-04T15:05:39Z",
     "sourceUrl": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.1.1",
     "reason": "availability-metadata-invalid",
     "error": "GDO interval end does not align with its advertised timestep"
@@ -150,27 +150,27 @@
       "publishedAt": null
     },
     "attempt": {
-      "checkedAt": "2026-12-03T07:51:31Z",
+      "checkedAt": "2026-12-04T15:05:37Z",
       "retrieval": "ok",
       "format": "passed",
       "semantic": "passed",
       "reason": null
     },
     "accepted": {
-      "fetchedAt": "2026-12-03T07:51:31Z",
+      "fetchedAt": "2026-12-04T15:05:37Z",
       "format": "passed",
       "semantic": "passed",
       "period": "unverified"
     },
-    "cache": "unchanged",
+    "cache": "new",
     "version": {
-      "contentHash": "9db66ca622629e54772e08562c7b7969c16532fd7baaccc5f2d8f66302db8de7",
+      "contentHash": "fa4637afea7c5bfc678569f005509d82b747bba31b2c8a17100d0fdc7cc738a6",
       "observationId": null,
       "revisionId": null
     },
     "extensions": {
       "periodVerification": {
-        "checkedAt": "2026-12-03T07:51:34Z",
+        "checkedAt": "2026-12-04T15:05:39Z",
         "sourceUrl": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.1.1",
         "reason": "availability-metadata-invalid",
         "error": "GDO interval end does not align with its advertised timestep"
