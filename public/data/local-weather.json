@@ -8743,9 +8743,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/iowa",
@@ -8759,11 +8759,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -8771,14 +8771,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "d4a08c357a839ad8ac8d4dd4dd26fb81644669651663c6d4753ceee793efbc2c",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "kansas": {
       "days": [
@@ -17523,9 +17525,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/kansas",
@@ -17539,11 +17541,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -17551,14 +17553,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "4858b79d53842ae818795f8900b928461b17fce6807e1f6a7ac01242addcd97a",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "saskatchewan": {
       "days": [
@@ -26303,9 +26307,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/saskatchewan",
@@ -26319,11 +26323,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -26331,14 +26335,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "5b1b5f9c738409b73e62efa0991eb3b5b6b84a258b379d442a7d506ad663ff08",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "france": {
       "days": [
@@ -35083,9 +35089,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/france",
@@ -35099,11 +35105,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -35111,14 +35117,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "0e090d644aaf3cd740577f5dd6698ffa5dfc12e23ced6dd1fd2b0a525727c5af",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "germany": {
       "days": [
@@ -43863,9 +43871,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/germany",
@@ -43879,11 +43887,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -43891,14 +43899,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "0dffabea13e7bb72b9a4ab86dcee15bb1cd86743cf778ec2567ae54fed478d58",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "krasnodar": {
       "days": [
@@ -52643,9 +52653,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/krasnodar",
@@ -52659,11 +52669,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -52671,14 +52681,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "b3d65c97216e3dc079013074283682a4c7e790d6ad2b548a6bda865735bbcd21",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "ukraine": {
       "days": [
@@ -61423,9 +61435,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/ukraine",
@@ -61439,11 +61451,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -61451,14 +61463,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "bdfc5acd9451126f50bdfa0d8b31cacfb5a7e71bfc5f742c42ae785ef8fc063b",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "mato-grosso": {
       "days": [
@@ -70203,9 +70217,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/mato-grosso",
@@ -70219,11 +70233,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -70231,14 +70245,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "e5d0a4ef1e01559d621b035d9b1d409dadade5f76209e8768990259a75d79699",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "pampas": {
       "days": [
@@ -78983,9 +78999,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/pampas",
@@ -78999,11 +79015,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -79011,14 +79027,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "f88d8a64751e9ded6c602e0ca0275da29dbddcdf1dc1c48d39b6afc172bd9d0d",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "henan": {
       "days": [
@@ -87763,9 +87781,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/henan",
@@ -87779,11 +87797,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -87791,14 +87809,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "175ae9f134d25dc99ad783c3020c2995d0b8d9c2f1b55cd4fb8cdb421f3d533f",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "jilin": {
       "days": [
@@ -96543,9 +96563,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/jilin",
@@ -96559,11 +96579,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -96571,14 +96591,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "f4e973233411dcdeec287d9400d27717fc6719e311f9c27810f204364d613433",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "india-rice": {
       "days": [
@@ -105323,9 +105345,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/india-rice",
@@ -105339,11 +105361,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -105351,14 +105373,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "d7775755dc55634f17a4710d0e9dbe1a5591fee9f22481d4439e54e661934f27",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "punjab": {
       "days": [
@@ -114103,9 +114127,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/punjab",
@@ -114119,11 +114143,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -114131,14 +114155,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "cf2ad0c30ee1c10c65dfcc91d9265beaecb58f18d65a0313c57ac9e59c2edf06",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "thailand": {
       "days": [
@@ -122883,9 +122909,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/thailand",
@@ -122899,11 +122925,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -122911,14 +122937,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "95d899cba6a15fc419b8d393c005e959a1584917fec878c26564c76638c0fa24",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "australia": {
       "days": [
@@ -131663,9 +131691,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/australia",
@@ -131679,11 +131707,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -131691,14 +131719,16 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "1c7c111723b7b486a4606bfb410fe20f7d39e8ff6ac7b0b4f4c143c8728844b1",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     },
     "free-state": {
       "days": [
@@ -140443,9 +140473,9 @@
         "GEOSIT",
         "POWER"
       ],
-      "status": "ok",
+      "status": "error",
       "fetchedAt": "2026-12-06T15:50:00Z",
-      "lastAttemptAt": "2026-12-06T15:50:00Z",
+      "lastAttemptAt": "2026-12-07T19:56:35Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "weather/free-state",
@@ -140459,11 +140489,11 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-06T15:50:00Z",
+          "checkedAt": "2026-12-07T19:56:35Z",
           "retrieval": "ok",
-          "format": "passed",
-          "semantic": "passed",
-          "reason": null
+          "format": "unknown",
+          "semantic": "failed",
+          "reason": "semantic_validation_failed"
         },
         "accepted": {
           "fetchedAt": "2026-12-06T15:50:00Z",
@@ -140471,16 +140501,18 @@
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "new",
+        "cache": "retained-validation",
         "version": {
           "contentHash": "51d131ab32e6fcbac601bf35c8a649318a3b8ccf31e6da618d7c38352f7ababe",
           "observationId": null,
           "revisionId": null
         },
         "extensions": {}
-      }
+      },
+      "error": "Missing sentinel or implausible daily value",
+      "failureKind": "validation"
     }
   },
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:50:00Z"
+  "generatedAt": "2026-12-07T19:56:35Z"
 }
