@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "status": "sent",
+  "status": "uncertain",
   "sentEventIds": [
     "evt-6e8d91635e5f02c5"
   ],
-  "lastCheckedAt": "2026-12-06T15:52:08Z",
+  "lastCheckedAt": "2026-12-07T19:58:25Z",
   "deliveredEpisodes": {
     "episode-5ecd79ba4449ef3bc210618d1efe1166": "red"
   },
@@ -22,9 +22,9 @@
     "calendar": "unknown"
   },
   "latestRelease": {
-    "releaseId": "release-c36adbf83e445a71915559429513d927fd8a48427f1ff04f187263e486716e97",
-    "dataRevision": "576a52730c279f8efd7cc955df29d732dfb7d61a",
-    "snapshotSha256": "d2212a24a5b421b07904a733b6c15150164cb86e3ddcb151705ff3286d9b87bf"
+    "releaseId": "release-2bc48ffbef57cf307559ad8163cce3067577c25ae20518852d2d629858b32acd",
+    "dataRevision": "7e43342a9cf28327191aecfd6cfc53bf0fbdd0af",
+    "snapshotSha256": "4640f8f4aeeaddcdd8431619932bac4b48ed9c0bb9f7f0c08c3d275e8a27de93"
   },
   "lastAttemptRelease": {
     "releaseId": "release-7496b831ac27b195b85991b75c53ece0b11611a6df1773abeae93cb904face5a",
@@ -35,5 +35,15 @@
     "releaseId": "release-c36adbf83e445a71915559429513d927fd8a48427f1ff04f187263e486716e97",
     "dataRevision": "576a52730c279f8efd7cc955df29d732dfb7d61a",
     "snapshotSha256": "d2212a24a5b421b07904a733b6c15150164cb86e3ddcb151705ff3286d9b87bf"
-  }
+  },
+  "pendingAttempt": {
+    "release": {
+      "releaseId": "release-2bc48ffbef57cf307559ad8163cce3067577c25ae20518852d2d629858b32acd",
+      "dataRevision": "7e43342a9cf28327191aecfd6cfc53bf0fbdd0af",
+      "snapshotSha256": "4640f8f4aeeaddcdd8431619932bac4b48ed9c0bb9f7f0c08c3d275e8a27de93"
+    },
+    "messageId": "<wfl-0bac0c8c6c5b61b204bd32a2ef6a8dd2@world-food-lens.local>",
+    "preparedAt": "2026-12-07T19:58:25Z"
+  },
+  "errorCode": "SMTPIntentPending"
 }
