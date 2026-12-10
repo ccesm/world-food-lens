@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "status": "uncertain",
+  "status": "sent",
   "sentEventIds": [
     "evt-6e8d91635e5f02c5"
   ],
-  "lastCheckedAt": "2026-12-10T23:11:55Z",
+  "lastCheckedAt": "2026-12-10T23:11:57Z",
   "deliveredEpisodes": {
     "episode-5ecd79ba4449ef3bc210618d1efe1166": "red"
   },
-  "lastAttemptAt": "2026-12-07T19:58:27Z",
-  "lastSentAt": "2026-12-07T19:58:27Z",
+  "lastAttemptAt": "2026-12-10T23:11:57Z",
+  "lastSentAt": "2026-12-10T23:11:57Z",
   "acceptance": "smtp-accepted",
   "welcomeSentAt": "2026-09-22T13:46:53Z",
   "healthStates": {
@@ -18,7 +18,7 @@
     "soil": "current",
     "fao": "current",
     "costs": "current",
-    "enso": "insufficient",
+    "enso": "validation-failed",
     "calendar": "unknown"
   },
   "latestRelease": {
@@ -27,23 +27,13 @@
     "snapshotSha256": "f73efc72e9a6b2fb5b18d4e060a70887866fe1937fa8ce0223828e4463dd31dc"
   },
   "lastAttemptRelease": {
-    "releaseId": "release-2bc48ffbef57cf307559ad8163cce3067577c25ae20518852d2d629858b32acd",
-    "dataRevision": "7e43342a9cf28327191aecfd6cfc53bf0fbdd0af",
-    "snapshotSha256": "4640f8f4aeeaddcdd8431619932bac4b48ed9c0bb9f7f0c08c3d275e8a27de93"
+    "releaseId": "release-5305ee00e3fe18f0ceefe3b3aa0a512e53804ee9a71af010aee44dedb07feac3",
+    "dataRevision": "484b086821b3f487dbc30f60b1f8cac84992592a",
+    "snapshotSha256": "f73efc72e9a6b2fb5b18d4e060a70887866fe1937fa8ce0223828e4463dd31dc"
   },
   "lastProcessedRelease": {
-    "releaseId": "release-19a73febedb4a02c68e077480dbc25d223c4a6a6438d3d90261828a7b0ae6f40",
-    "dataRevision": "6e773adcd508b571fc640233ec636228e8683d02",
-    "snapshotSha256": "fc805e8f233ec545f501137f48319dc4e2639492f8cd40f0637bed7665548624"
-  },
-  "pendingAttempt": {
-    "release": {
-      "releaseId": "release-5305ee00e3fe18f0ceefe3b3aa0a512e53804ee9a71af010aee44dedb07feac3",
-      "dataRevision": "484b086821b3f487dbc30f60b1f8cac84992592a",
-      "snapshotSha256": "f73efc72e9a6b2fb5b18d4e060a70887866fe1937fa8ce0223828e4463dd31dc"
-    },
-    "messageId": "<wfl-2bc0744cb0342955e28bae32d758f049@world-food-lens.local>",
-    "preparedAt": "2026-12-10T23:11:55Z"
-  },
-  "errorCode": "SMTPIntentPending"
+    "releaseId": "release-5305ee00e3fe18f0ceefe3b3aa0a512e53804ee9a71af010aee44dedb07feac3",
+    "dataRevision": "484b086821b3f487dbc30f60b1f8cac84992592a",
+    "snapshotSha256": "f73efc72e9a6b2fb5b18d4e060a70887866fe1937fa8ce0223828e4463dd31dc"
+  }
 }
