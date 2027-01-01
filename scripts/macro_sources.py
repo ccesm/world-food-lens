@@ -23,6 +23,7 @@ WB_URL = "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-
 FAO_PAGE = "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
 FAO_URL = "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
 EIA_URL = "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M"
+EIA_DATAHUB_URL = "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-monthly.csv"
 EIA_XLS_URL = "https://www.eia.gov/dnav/pet/hist_xls/RBRTEm.xls"
 EIA_FRED_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU"
 USDA_URL = "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip"
@@ -276,7 +277,30 @@ def parse_eia_workbook(content, as_of=None):
     return {"monthly": series, "headline": latest_headline(series, "brent", "USD / barrel")}
 
 
-def fetch_eia():
+def parse_datahub_brent(content, previous, as_of=None):
+    """Accept only a continuous extension of the established Brent history."""
+    reader = csv.reader(io.StringIO(content.decode("utf-8-sig")), strict=True)
+    if next(reader, None) != ["Date", "Price"]:
+        raise ValueError("Unexpected DataHub monthly Brent columns")
+    rows = []
+    for day, price in reader:
+        if not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])-15", day):
+            raise ValueError("Unexpected DataHub monthly date")
+        year, month = map(int, day[:7].split("-"))
+        if (year - 1987) * 12 + month - 5 != len(rows):
+            raise ValueError("Discontinuous Brent history")
+        if not complete_month(day[:7], as_of) or not re.fullmatch(r"\d+(?:\.\d{1,2})?", price) or float(price) <= 0:
+            raise ValueError("Invalid or incomplete Brent observation")
+        rows.append({"month": day[:7], "brent": float(price)})
+    series = monthly_series(rows, "brent", as_of)
+    prior = (previous or {}).get("data", {}).get("monthly", [])
+    observed = {r["month"]:r["brent"] for r in rows}
+    if len(prior) < 12 or any(observed.get(r["month"]) != r["brent"] for r in prior):
+        raise ValueError("DataHub history does not match the accepted EIA series")
+    return {"monthly": series, "headline": latest_headline(series, "brent", "USD / barrel")}
+
+
+def fetch_eia(previous=None):
     url = EIA_URL
     try:
         content = download(url)
@@ -293,8 +317,18 @@ def fetch_eia():
             try:
                 content = download(url)
             except OSError as workbook_error:
-                raise OSError(f"EIA HTML: {exc}; FRED CSV: {mirror_error}; EIA XLS: {workbook_error}") from workbook_error
-            data = parse_eia_workbook(content)
+                url = EIA_DATAHUB_URL
+                try:
+                    content = download(url)
+                except OSError as error:
+                    raise OSError(f"EIA HTML: {exc}; FRED CSV: {mirror_error}; EIA XLS: {workbook_error}; DataHub: {error}") from error
+                data = parse_datahub_brent(content, previous)
+                result = wrap(data, "EIA · Brent", EIA_URL, url, data["headline"]["period"], "USD / barrel",
+                              "EIA Europe Brent monthly spot averages via DataHub. Historical overlap checked.")
+                result["source"]["mirror"] = "DataHub"
+                return result
+            else:
+                data = parse_eia_workbook(content)
         else:
             data = parse_fred_brent(content)
     else:
