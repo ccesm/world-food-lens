@@ -64,6 +64,24 @@ class MacroTests(unittest.TestCase):
         data = parse_fao("2014-2016=100\nDate,Food Price Index\n2026-06,100\n2026-08,110",AS_OF)
         self.assertIsNone(data["headline"]["momPct"])
 
+    def test_eia_403_uses_only_named_monthly_series(self):
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        from macro_sources import fetch_eia, EIA_URL, EIA_FRED_URL, parse_fred_brent
+        csv_data = b"observation_date,MCOILBRENTEU\n2026-07-01,80\n2026-08-01,90\n"
+        with patch("macro_sources.download", side_effect=[HTTPError(EIA_URL, 403, "", {}, None), csv_data]):
+            result = fetch_eia()
+        self.assertEqual(result["source"]["downloadUrl"], EIA_FRED_URL)
+        self.assertEqual(result["data"]["headline"]["momPct"], 12.5)
+        for bad in (csv_data.replace(b"MCOIL", b"DCOIL"), csv_data.replace(b"08-01", b"08-02"),
+                    csv_data.replace(b",90", b",NA"), csv_data + b"2026-08-01,91\n"):
+            with self.assertRaises(ValueError):
+                parse_fred_brent(bad, AS_OF)
+        with patch("macro_sources.download", return_value=b"unknown") as fetch:
+            with self.assertRaises(ValueError):
+                fetch_eia()
+            fetch.assert_called_once_with(EIA_URL)
+
     def test_eia_table_and_unit_validation(self):
         cells = "".join(f"<td class='B3'>{80+i if i<8 else ''}</td>" for i in range(12))
         text = "Dollars per Barrel<tr><td class='B4'>&nbsp;2026</td>"+cells+"</tr>"

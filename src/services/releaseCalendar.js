@@ -1,4 +1,4 @@
-import {releaseSources} from "../data/releaseSchedule.js";
+import {releaseSources, confirmedRelease} from "../data/releaseSchedule.js";
 import {monthOffset} from "./priceForecast.js";
 
 export function buildReleaseCalendar(today = new Date().toISOString().slice(0,10), sources = releaseSources) {
@@ -11,8 +11,7 @@ export function buildReleaseCalendar(today = new Date().toISOString().slice(0,10
   for(let i=0;i<=12;i++) {
     const month = monthOffset(currentMonth,i);
     for(const source of sources) {
-      const day = month.startsWith("2026-") ? source.dates2026?.[Number(month.slice(5))-1] : null;
-      const exact = day ? `${month}-${String(day).padStart(2,"0")}` : source.confirmed?.[month];
+      const exact = confirmedRelease(source, month);
       let start = exact || `${month}-${String(source.window[0]).padStart(2,"0")}`;
       let end = exact || `${month}-${String(source.window[1]).padStart(2,"0")}`;
       if(end < today || start > endDate)continue;

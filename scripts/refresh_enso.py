@@ -147,6 +147,8 @@ def parse(advisory, probability_page, outlook_page):
     date_match = re.search(r"\b(\d{1,2})\s+([A-Z][a-z]+)\s+(20\d\d)\b", plain)
     status = re.search(r"ENSO Alert System Status:\s*(El Niño Advisory|La Niña Advisory|ENSO-Neutral)", plain, re.I)
     value = re.search(r"reaching\s+([+-]?[0-9]+(?:\.[0-9]+)?)\s*°C\s+in\s+Niño-3\.4", plain, re.I)
+    if not value:
+        value = re.search(r"\bNiño-3\.4 index was at ([+-]?\d+(?:\.\d+)?)\s*°C\b", plain, re.I)
     if not date_match or not status or not value:
         raise ValueError("NOAA advisory date, status or Niño-3.4 changed")
     month = MONTHS.get(date_match.group(2)[:3].title())

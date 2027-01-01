@@ -20,6 +20,14 @@ def table(columns):
 
 
 class TestENSOCache(unittest.TestCase):
+    def test_named_index_distinct_from_eastern_indices(self):
+        text = ADVISORY.split("values increased")[0] + (
+            "Niño-3 and Niño-1+2 increased to +3.6°C and +5.0°C, "
+            "while the Niño-3.4 index was at +2.3°C, a slight decrease.")
+        self.assertEqual(parse(text, table(3), table(7))["nino34"], 2.3)
+        with self.assertRaises(ValueError):
+            parse(text.replace("Niño-3.4", "Niño-4"), table(3), table(7))
+
     def strength_statement(self, statement):
         advisory = ADVISORY.replace(ADVISORY.splitlines()[1], statement)
         return parse(advisory, table(3), table(7))

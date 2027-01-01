@@ -23,6 +23,7 @@ WB_URL = "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-
 FAO_PAGE = "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
 FAO_URL = "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
 EIA_URL = "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M"
+EIA_FRED_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU"
 USDA_URL = "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip"
 NS = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
@@ -239,10 +240,37 @@ def fetch_fao():
                 "Nominal export-weighted food price index. Recent meat inputs mix projected and observed prices; the index can be revised.")
 
 
+def parse_fred_brent(content, as_of=None):
+    """FRED redistribution of EIA monthly Europe Brent spot FOB, USD/barrel."""
+    reader = csv.reader(io.StringIO(content.decode("utf-8-sig")), strict=True)
+    if next(reader, None) != ["observation_date", "MCOILBRENTEU"]:
+        raise ValueError("Unexpected FRED monthly Brent series")
+    rows = []
+    for date, raw in reader:
+        if not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])-01", date):
+            raise ValueError("Unexpected FRED monthly Brent date")
+        value = numeric(raw)
+        if value is None or value <= 0:
+            raise ValueError("Invalid monthly Brent value")
+        rows.append({"month": date[:7], "brent": value})
+    series = monthly_series(rows, "brent", as_of)
+    return {"monthly": series, "headline": latest_headline(series, "brent", "USD / barrel")}
+
+
 def fetch_eia():
-    data = parse_eia(download(EIA_URL))
-    return wrap(data, "EIA · Brent", EIA_URL, EIA_URL, data["headline"]["period"], "USD / barrel",
-                "Europe Brent spot price FOB, published monthly averages. Not a real-time or futures quote.")
+    url = EIA_URL
+    try:
+        content = download(url)
+    except HTTPError as exc:
+        if exc.code != 403:
+            raise
+        url = EIA_FRED_URL
+        data = parse_fred_brent(download(url))
+    else:
+        data = parse_eia(content)
+    return wrap(data, "EIA · Brent", EIA_URL, url, data["headline"]["period"], "USD / barrel",
+                "Europe Brent spot price FOB, published monthly averages. Not a real-time or futures quote."
+                + (" EIA data via FRED MCOILBRENTEU." if url == EIA_FRED_URL else ""))
 
 
 EU_MEMBERS = {"Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czech Republic",

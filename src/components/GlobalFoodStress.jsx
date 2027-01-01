@@ -3,7 +3,7 @@ import {sourceStateLabel} from "../services/officialSources.js";
 import "../food-system.css";
 
 const copy={
-  zh:{title:"全球粮食压力监测",intro:"地区冲击何时可能传导到全球？先检查收成、库存、贸易和成本是否共同承压，再看市场是否确认。这里展示可追溯的实验筛查，不把天气事件等同于减产。",
+  zh:{title:"全球粮食压力监测（旧版／实验）",intro:"地区冲击何时可能传导到全球？先检查收成、库存、贸易和成本是否共同承压，再看市场是否确认。这里展示可追溯的实验筛查，不把天气事件等同于减产。",
     total:"综合压力评分",missing:"证据不足 · 暂不评分",coverage:"可计分证据权重",known:"已知因子贡献",knownNote:"不是综合风险分，也不是发生概率",notice:"这是一项分析性预警工具，不是对饥荒、粮食短缺或未来资产价格的预测。权重尚未经历史危机样本验证，不声称与 1972 年存在量化相似性。",
     factor:"查看七项因子与证据",weight:"权重",score:"标准化分",contribution:"加权贡献",unknown:"未接通足够观测",confidence:"解读置信度：中 · 代理指标",date:"观测期",fetch:"成功下载",source:"来源",raw:"原始指标",rule:"规则", unavailableReason:"需要地区级作物天气、可比的进口采购记录或当前有效的贸易/运输状态。季节日历、RONI 和历史政策条目不能替代这些证据。",
     factors:{crop:"多产区作物压力",stocks:"谷物库存缓冲",imports:"进口需求冲击",energy:"能源与化肥成本",trade:"贸易限制与物流",prices:"食品价格水平确认",synchronization:"关键窗口同步受压"},
@@ -19,7 +19,7 @@ const copy={
     earlyTitle:"早期信号 · 部分接入",earlyText:"作物窗口已有 NASA 代表点温度、降雨和模型土壤湿润度，以及 GDO 干旱背景；冠层状态、作物评级、卫星植被、灌溉与采购招标仍缺失。当前尚不能自动判断“天气恶化但官方预测稳定”的分歧。",
     officialTitle:"官方确认 · 已有部分数据",officialText:"已接通 USDA 年度供需、FAO 月度指数、World Bank 成本基准和 NOAA 海温背景。并非地区级收成确认；库存与贸易可用性还需要更多核验。",
   },
-  en:{title:"Global Food Stress Monitor",intro:"When can a regional shock spread globally? Check whether harvests, stocks, trade and costs reinforce one another, then look for market confirmation. This transparent experimental screen does not equate bad weather with crop failure.",
+  en:{title:"Global Food Stress Monitor (legacy / experimental)",intro:"When can a regional shock spread globally? Check whether harvests, stocks, trade and costs reinforce one another, then look for market confirmation. This transparent experimental screen does not equate bad weather with crop failure.",
     total:"Overall stress score",missing:"Insufficient evidence · not scored",coverage:"Scorable evidence weight",known:"Known-factor contribution",knownNote:"Not a total risk score or probability",notice:"This indicator is an analytical early-warning tool. It is not a prediction of famine, food shortages, or future asset prices. Weights are not validated against crisis episodes; no quantified similarity to 1972 is claimed.",
     factor:"Inspect seven factors and their evidence",weight:"Weight",score:"Normalized score",contribution:"Contribution",unknown:"Insufficient connected observations",confidence:"Interpretive confidence: medium · proxy",date:"Observation",fetch:"Successful fetch",source:"Source",raw:"Raw indicator",rule:"Rule",unavailableReason:"Requires regional crop/weather observations, comparable importer purchases, or currently verified trade/logistics status. Seasonal calendars, RONI and historical policy records cannot replace this evidence.",
     factors:{crop:"Multi-region crop stress",stocks:"Grain inventory buffer",imports:"Importer demand shock",energy:"Energy and fertilizer costs",trade:"Trade restrictions / logistics",prices:"Food price-level confirmation",synchronization:"Critical-window synchronization"},
