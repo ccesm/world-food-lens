@@ -248,7 +248,7 @@ def main():
     if previous.get("schemaVersion", 1) != 1 or not isinstance(previous.get("sources"), dict):
         raise ValueError("Unsupported existing cache; refusing to overwrite")
     fetchers = {"worldBank": fetch_world_bank, "fao": fetch_fao,
-                "eia": fetch_eia, "usda": fetch_usda, "noaa": fetch_noaa}
+                "eia": lambda: fetch_eia(previous.get("sources", {}).get("eia")), "usda": fetch_usda, "noaa": fetch_noaa}
     bundle, failures = refresh_bundle(previous, fetchers)
     write_cache(args.output, bundle)
     for key in fetchers:

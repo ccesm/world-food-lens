@@ -34,6 +34,9 @@ export default function SourceDesk({bundle,lang,recovered}) {
         <a className="source-link" href={record?.source?.url || definition.homepage} target="_blank" rel="noopener noreferrer">{definition.label} ↗</a>
         <span><small>{zh?"观测期 / 市场年度":"Observation / marketing year"}</small>{record?.source?.period || (definition.editorial?"—":old?.period || "—")}
           {record?.data?.releasePeriod && <small>{zh?"出版版本":"Publication vintage"}: {record.data.releasePeriod}</small>}
+          {key==="eia" && record?.source?.mirror==="DataHub" && <small>
+            {zh?"EIA 原站连接失败，使用 DataHub 转发的月均价":"EIA direct fetch failed. Monthly averages via DataHub"}
+          </small>}
           {record?.source?.unit && <small>{record.source.unit}</small>}</span>
         <span><small>{zh?"成功抓取（UTC）":"Successful fetch (UTC)"}</small>{record?.fetchedAt || "—"}
           <small>{zh?"最近尝试":"Latest attempt"}: {record?.lastAttemptAt || "—"}</small></span>

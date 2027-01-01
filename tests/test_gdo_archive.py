@@ -49,3 +49,21 @@ class ArchiveTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 m.fetch_eia()
             self.assertEqual(get.call_count, 2)
+
+    def test_datahub_requires_matching_continuous_monthly_history(self):
+        from datetime import date
+        months = [f"{1987+i//12}-{i%12+1:02d}" for i in range(4,17)]
+        old = {"data":{"monthly":[{"month": m, "brent":20} for m in months[:-1]]}}
+        csv = ("Date,Price\n" + "".join(f"{m}-15,20.00\n" for m in months)).encode()
+        with patch.object(m, "download", side_effect=[TimeoutError()]*3+[csv]):
+            result = m.fetch_eia(old)
+        self.assertEqual(result["source"]["mirror"], "DataHub")
+        self.assertEqual(result["source"]["period"], "1988-05")
+        for bad in [csv.replace(b"20.00", b"21.00", 1), csv.replace(b"-15", b"-01"),
+                    csv.replace(b"1988-04-15,20.00\n", b""), csv.replace(b"Price", b"WTI")]:
+            with self.assertRaises(ValueError):
+                m.parse_datahub_brent(bad, old)
+        with self.assertRaises(ValueError):
+            m.parse_datahub_brent(csv, None)
+        with self.assertRaises(ValueError):
+            m.parse_datahub_brent(csv, old, date(1988, 5, 20))
