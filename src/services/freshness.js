@@ -1,4 +1,4 @@
-import {releaseSources} from "../data/releaseSchedule.js";
+import {releaseSources, confirmedRelease} from "../data/releaseSchedule.js";
 import spec from "../data/dataContract.json" with {type:"json"};
 
 const DAY = 86400000;
@@ -42,9 +42,8 @@ export function publicationState(key, period, now = Date.now()) {
   const schedule = releaseSources.find(row => row.id === (key === "enso" ? "noaa" : key));
   const target = ["fao", "worldBank", "eia", "noaa"].includes(key) ? monthAt(now, -1) : current;
   if (["fao", "worldBank"].includes(key) && observed >= current) return "unknown";
-  const knownDate = key === "enso" ? schedule?.confirmed?.[current] :
-    date.getUTCFullYear() === 2026 && schedule?.dates2026 ?
-      `${current}-${String(schedule.dates2026[date.getUTCMonth()]).padStart(2, "0")}` : null;
+  // RONI observations do not follow the ENSO discussion schedule.
+  const knownDate = key === "noaa" ? null : confirmedRelease(schedule, current);
   if (knownDate) {
     if (observed >= target) return "current";
     if (observed < monthAt(Date.parse(`${target}-01`), -1)) return "overdue";

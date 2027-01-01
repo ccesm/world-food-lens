@@ -23,7 +23,12 @@ test("monthly cadence uses confirmed releases with grace, not calendar turnover"
   assert.equal(publicationState("usda","2026-09",time("2026-10-12")),"overdue");
   assert.equal(publicationState("enso","2026-09-10",time("2026-10-04")),"awaiting");
   assert.equal(publicationState("enso","2026-09-10",time("2026-10-11")),"overdue");
-  assert.equal(publicationState("fao","2026-11",time("2027-01-02")),"unknown");
+  assert.equal(publicationState("fao","2026-11",time("2027-01-02")),"awaiting");
+  assert.equal(publicationState("fao","2026-11",time("2027-01-11")),"overdue");
+  assert.equal(publicationState("usda","2026-12",time("2027-01-01")),"awaiting");
+  assert.equal(publicationState("enso","2026-12-10",time("2027-01-01")),"awaiting");
+  assert.equal(publicationState("noaa","2026-11",time("2027-01-01")),"unknown");
+  assert.equal(publicationState("fao","2027-11",time("2028-01-02")),"unknown");
   assert.equal(publicationState("worldBank","2026-08",time("2026-10-02")),"unknown");
   assert.equal(publicationState("drought","2026-08-01",time("2026-10-02")),"overdue");
   for(const period of [null,"invalid","2026-02-30","2026-11-01"])
