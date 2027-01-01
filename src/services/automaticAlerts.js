@@ -207,7 +207,7 @@ export function evaluateAutomaticAlerts({weather, drought, official, enso, previ
             `${point.label}: the official short-term SPI map class is ${dry.value}, overlapping the current calendar-estimated growing season. Layer date: ${dry.period}; this represents the sampled point only.`),
           rule:text("WFL 黄灯筛查：日期被官方可用范围证实的 1 个月 SPI 严重 / 极端偏干 + 当前播种、营养生长、开花或灌浆期。不由 ENSO 推断；本版不自动发出干旱红灯。",
             "WFL yellow screen: 1-month SPI severe/extreme dryness with a date corroborated by official availability, plus current planting, vegetative, flowering or grain-fill stage. Not inferred from ENSO; no automatic red drought classification in this version."),
-          sourcePeriod:dry.period, sources:[{label:"Copernicus CEMS · GDO SPI (1 month)", url:dry.url, period:dry.period},
+          sourcePeriod:dry.period, sources:[{label:"Copernicus CEMS · GDO SPI (1 month)", url:drought.maps.shortTerm.archiveUrl ?? dry.url, period:dry.period},
             {label:"USDA-informed seasonal calendar · WFL estimate", url:calendar.source, period:"Monthly seasonal template"}], target:"#drought-monitor"};
       }
       outcome(dryId, Boolean(dry), dryAlert);

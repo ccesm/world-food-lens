@@ -8,7 +8,7 @@ const spiLabels={
   zh:{"extremely-dry":"极端偏干","severely-dry":"严重偏干","moderately-dry":"中度偏干","near-normal":"接近常年","moderately-wet":"中度偏湿","very-wet":"明显偏湿","extremely-wet":"极端偏湿","no-data":"该栅格无资料"},
   en:{"extremely-dry":"Extremely dry","severely-dry":"Severely dry","moderately-dry":"Moderately dry","near-normal":"Near normal","moderately-wet":"Moderately wet","very-wet":"Very wet","extremely-wet":"Extremely wet","no-data":"No data at this grid cell"},
 };
-const riskLabels={zh:{high:"高",medium:"中",low:"低","no-hotspot":"未显示彩色热点／未分类"},en:{high:"High",medium:"Medium",low:"Low","no-hotspot":"No coloured hotspot / unclassified"}};
+const riskLabels={zh:{"no-data":"该栅格无资料",high:"高",medium:"中",low:"低","no-hotspot":"未显示彩色热点／未分类"},en:{"no-data":"No data at this cell",high:"High",medium:"Medium",low:"Low","no-hotspot":"No coloured hotspot / unclassified"}};
 const soilLabels={zh:{"very-dry":"低于历史第 10 百分位","drier":"低于历史第 25 百分位","near-normal":"历史中间范围","wetter":"高于历史第 75 百分位","very-wet":"高于历史第 90 百分位"},en:{"very-dry":"Below historical 10th percentile","drier":"Below historical 25th percentile","near-normal":"Historical middle range","wetter":"Above historical 75th percentile","very-wet":"Above historical 90th percentile"}};
 const mapLabels={zh:{shortTerm:"短期 SPI · 1 个月",longTerm:"长期 SPI · 6 个月",impactRisk:"农业干旱影响风险"},en:{shortTerm:"Short-term SPI · 1 month",longTerm:"Long-term SPI · 6 months",impactRisk:"Agricultural drought impact risk"}};
 
@@ -41,7 +41,11 @@ export default function DroughtSoilMonitor({drought,weather,rows,month,year,lang
           <p className="fs-muted">{zh?"SPI 表示该栅格降水相对历史分布的位置。农业影响风险还含暴露与脆弱性，只可作热点筛查；“未显示热点”不是安全结论。":"SPI locates grid-cell precipitation within its historical distribution. Agricultural impact risk also includes exposure and vulnerability and is for hotspot screening; no coloured hotspot is not a safety finding."}</p>
         </>}
         <div className="drought-map-control"><label className="fs-control">{zh?"全球官方图层":"Official global layer"}<select value={mapKey} onChange={event=>setMapKey(event.target.value)}>{Object.keys(mapLabels[lang]).map(key=><option key={key} value={key}>{mapLabels[lang][key]}</option>)}</select></label></div>
-        {selectedMap&&!mapFailed?<figure className="drought-map"><img src={selectedMap.url} onError={()=>setMapFailed(true)} alt={`${mapLabels[lang][mapKey]} · ${selectedMap.period}`} loading="lazy"/><figcaption>{selectedMap.period} · Copernicus GDO{selectedMap.periodVerified!==true?(zh?" · 日期待核实":" · date unverified"):""}</figcaption></figure>:<p role="status">{zh?"全球图层暂时无法读取；上方缓存点值仍保留其原始资料日期。":"The global layer cannot be loaded; cached point classifications retain their source dates."}</p>}
+        {selectedMap?.archiveUrl&&<p className="fs-muted">
+          {zh?"点值取自带日期的官方栅格。下图仅供参考，地图服务未确认图像日期。":"Point values use dated official rasters. The reference map below has no confirmed image date."}
+          {" "}<a href={selectedMap.archiveUrl}>{zh?"原始数据（年度 ZIP）":"Source data (annual ZIP)"}</a>
+        </p>}
+        {selectedMap&&!mapFailed?<figure className="drought-map"><img src={selectedMap.url} onError={()=>setMapFailed(true)} alt={`${mapLabels[lang][mapKey]} · ${selectedMap.period}`} loading="lazy"/><figcaption>{selectedMap.period} · Copernicus GDO{selectedMap.archiveUrl||selectedMap.periodVerified!==true?(zh?" · 日期待核实":" · date unverified"):""}</figcaption></figure>:<p role="status">{zh?"全球图层暂时无法读取；上方缓存点值仍保留其原始资料日期。":"The global layer cannot be loaded; cached point classifications retain their source dates."}</p>}
         {mapKey==="impactRisk"?<p className="fs-muted">{zh?"农业影响风险图例：红色为高、橙色为中、黄色为低；未着色不等于安全。":"Agricultural impact risk: red = high, orange = medium, yellow = low; uncoloured does not mean safe."}</p>:<div className="drought-legend" aria-label={zh?"SPI 图例":"SPI legend"}><span className="dry-3">{zh?"极端偏干":"Extreme dry"}</span><span className="dry-2">{zh?"严重偏干":"Severe dry"}</span><span className="dry-1">{zh?"中度偏干":"Moderate dry"}</span><span className="normal">{zh?"接近常年":"Near normal"}</span><span className="wet">{zh?"偏湿":"Wet"}</span></div>}
         <a href="https://drought.emergency.copernicus.eu/tumbo/gdo/map/" target="_blank" rel="noreferrer">Copernicus GDO · {zh?"官方地图与方法":"Official map & methods"} ↗</a>
       </section>

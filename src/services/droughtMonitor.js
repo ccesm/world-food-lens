@@ -2,7 +2,7 @@ import {freshCheck, publicationState} from "./dataHealth.js";
 const DAY=86400000;
 const GDO_URL="https://drought.emergency.copernicus.eu/api/wms?";
 const SPI=new Set(["extremely-dry","severely-dry","moderately-dry","near-normal","moderately-wet","very-wet","extremely-wet","no-data"]);
-const IMPACT=new Set(["high","medium","low","no-hotspot"]);
+const IMPACT=new Set(["high","medium","low","no-hotspot","no-data"]);
 const MAX_AGE={shortTerm:35,longTerm:75,impactRisk:45};
 
 export function validateDroughtBundle(bundle,now=Date.now()){

@@ -23,6 +23,7 @@ WB_URL = "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-
 FAO_PAGE = "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
 FAO_URL = "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
 EIA_URL = "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M"
+EIA_XLS_URL = "https://www.eia.gov/dnav/pet/hist_xls/RBRTEm.xls"
 EIA_FRED_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU"
 USDA_URL = "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip"
 NS = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
@@ -257,6 +258,24 @@ def parse_fred_brent(content, as_of=None):
     return {"monthly": series, "headline": latest_headline(series, "brent", "USD / barrel")}
 
 
+def parse_eia_workbook(content, as_of=None):
+    import xlrd
+    book = xlrd.open_workbook(file_contents=content)
+    sheet = book.sheet_by_name("Data 1")
+    if (sheet.row_values(1) != ["Sourcekey", "RBRTE"] or
+            sheet.row_values(2) != ["Date", "Europe Brent Spot Price FOB (Dollars per Barrel)"]):
+        raise ValueError("Unexpected EIA Brent workbook")
+    rows = []
+    for i in range(3, sheet.nrows):
+        stamp, price = sheet.row_values(i)
+        date = xlrd.xldate_as_datetime(stamp, book.datemode)
+        if date.day != 15 or not isinstance(price, (float, int)) or not math.isfinite(price) or price <= 0:
+            raise ValueError("Invalid EIA monthly observation")
+        rows.append({"month": date.strftime("%Y-%m"), "brent": price})
+    series = monthly_series(rows, "brent", as_of)
+    return {"monthly": series, "headline": latest_headline(series, "brent", "USD / barrel")}
+
+
 def fetch_eia():
     url = EIA_URL
     try:
@@ -267,7 +286,17 @@ def fetch_eia():
                 isinstance(exc, TimeoutError) or isinstance(getattr(exc, "reason", None), TimeoutError)):
             raise
         url = EIA_FRED_URL
-        data = parse_fred_brent(download(url))
+        try:
+            content = download(url)
+        except OSError as mirror_error:
+            url = EIA_XLS_URL
+            try:
+                content = download(url)
+            except OSError as workbook_error:
+                raise OSError(f"EIA HTML: {exc}; FRED CSV: {mirror_error}; EIA XLS: {workbook_error}") from workbook_error
+            data = parse_eia_workbook(content)
+        else:
+            data = parse_fred_brent(content)
     else:
         data = parse_eia(content)
     return wrap(data, "EIA · Brent", EIA_URL, url, data["headline"]["period"], "USD / barrel",
