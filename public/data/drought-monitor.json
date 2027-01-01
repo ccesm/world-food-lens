@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:37:31Z",
+  "generatedAt": "2027-01-01T21:41:42Z",
   "maps": {
     "shortTerm": {
       "period": "2026-12-11",
@@ -131,8 +131,8 @@
     }
   },
   "status": "ok",
-  "fetchedAt": "2027-01-01T21:37:31Z",
-  "lastAttemptAt": "2027-01-01T21:37:31Z",
+  "fetchedAt": "2027-01-01T21:41:42Z",
+  "lastAttemptAt": "2027-01-01T21:41:42Z",
   "source": {
     "name": "Copernicus Emergency Management Service / Global Drought Observatory",
     "url": "https://drought.emergency.copernicus.eu/tumbo/gdo/map/",
@@ -141,7 +141,7 @@
   },
   "periodVerified": true,
   "periodVerification": {
-    "checkedAt": "2027-01-01T21:37:31.415413+00:00",
+    "checkedAt": "2027-01-01T21:41:42.113078+00:00",
     "sourceUrl": "https://drought.emergency.copernicus.eu/data/Drought_Observatories_datasets/GDO_ERA5_Standardized_Precipitation_Index_SPI1/ver2-0-0/spa01_m_gdo_20260101_20261211_t.zip",
     "reason": "dated-archive-member"
   },
@@ -158,19 +158,19 @@
       "publishedAt": null
     },
     "attempt": {
-      "checkedAt": "2027-01-01T21:37:31Z",
+      "checkedAt": "2027-01-01T21:41:42Z",
       "retrieval": "ok",
       "format": "passed",
       "semantic": "passed",
       "reason": null
     },
     "accepted": {
-      "fetchedAt": "2027-01-01T21:37:31Z",
+      "fetchedAt": "2027-01-01T21:41:42Z",
       "format": "passed",
       "semantic": "passed",
       "period": "verified"
     },
-    "cache": "new",
+    "cache": "unchanged",
     "version": {
       "contentHash": "572501268c7516210b221bffde41e290223314f7d677e6c73f0b75a2a0750307",
       "observationId": null,
@@ -178,7 +178,7 @@
     },
     "extensions": {
       "periodVerification": {
-        "checkedAt": "2027-01-01T21:37:31.415413+00:00",
+        "checkedAt": "2027-01-01T21:41:42.113078+00:00",
         "sourceUrl": "https://drought.emergency.copernicus.eu/data/Drought_Observatories_datasets/GDO_ERA5_Standardized_Precipitation_Index_SPI1/ver2-0-0/spa01_m_gdo_20260101_20261211_t.zip",
         "reason": "dated-archive-member"
       }

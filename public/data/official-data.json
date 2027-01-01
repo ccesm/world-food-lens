@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:36:50Z",
+  "generatedAt": "2027-01-01T21:41:00Z",
   "sources": {
     "usda": {
       "source": {
@@ -94896,8 +94896,8 @@
       },
       "refreshKind": "unchanged",
       "status": "ok",
-      "fetchedAt": "2027-01-01T21:36:55Z",
-      "lastAttemptAt": "2027-01-01T21:36:50Z",
+      "fetchedAt": "2027-01-01T21:41:07Z",
+      "lastAttemptAt": "2027-01-01T21:41:00Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "usda",
@@ -94911,14 +94911,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2027-01-01T21:36:50Z",
+          "checkedAt": "2027-01-01T21:41:00Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2027-01-01T21:36:55Z",
+          "fetchedAt": "2027-01-01T21:41:07Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -95318,7 +95318,7 @@
           },
           "derived": {
             "methodVersion": "stock-to-use/v1",
-            "calculatedAt": "2027-01-01T21:36:55Z",
+            "calculatedAt": "2027-01-01T21:41:07Z",
             "inputs": [
               {
                 "datasetId": "usda",
@@ -97125,8 +97125,8 @@
         }
       },
       "status": "ok",
-      "fetchedAt": "2027-01-01T21:36:50Z",
-      "lastAttemptAt": "2027-01-01T21:36:50Z",
+      "fetchedAt": "2027-01-01T21:41:00Z",
+      "lastAttemptAt": "2027-01-01T21:41:00Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "fao",
@@ -97140,14 +97140,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2027-01-01T21:36:50Z",
+          "checkedAt": "2027-01-01T21:41:00Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2027-01-01T21:36:50Z",
+          "fetchedAt": "2027-01-01T21:41:00Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -97161,7 +97161,7 @@
         "extensions": {
           "derived": {
             "methodVersion": "monthly-change/v1",
-            "calculatedAt": "2027-01-01T21:36:50Z",
+            "calculatedAt": "2027-01-01T21:41:00Z",
             "inputs": [
               {
                 "datasetId": "fao",
@@ -98282,8 +98282,8 @@
         "advisoryUrl": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
       },
       "status": "ok",
-      "fetchedAt": "2027-01-01T21:36:50Z",
-      "lastAttemptAt": "2027-01-01T21:36:50Z",
+      "fetchedAt": "2027-01-01T21:41:01Z",
+      "lastAttemptAt": "2027-01-01T21:41:00Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "noaa",
@@ -98297,14 +98297,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2027-01-01T21:36:50Z",
+          "checkedAt": "2027-01-01T21:41:00Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2027-01-01T21:36:50Z",
+          "fetchedAt": "2027-01-01T21:41:01Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -105621,8 +105621,8 @@
         ]
       },
       "status": "ok",
-      "fetchedAt": "2027-01-01T21:36:50Z",
-      "lastAttemptAt": "2027-01-01T21:36:50Z",
+      "fetchedAt": "2027-01-01T21:41:00Z",
+      "lastAttemptAt": "2027-01-01T21:41:00Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "worldBank",
@@ -105636,14 +105636,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2027-01-01T21:36:50Z",
+          "checkedAt": "2027-01-01T21:41:00Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2027-01-01T21:36:50Z",
+          "fetchedAt": "2027-01-01T21:41:00Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -105657,7 +105657,7 @@
         "extensions": {
           "derived": {
             "methodVersion": "monthly-change/v1",
-            "calculatedAt": "2027-01-01T21:36:50Z",
+            "calculatedAt": "2027-01-01T21:41:00Z",
             "inputs": [
               {
                 "datasetId": "worldBank",
@@ -105676,10 +105676,11 @@
       "source": {
         "label": "EIA · Brent",
         "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
-        "downloadUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+        "downloadUrl": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-monthly.csv",
         "period": "2026-11",
         "unit": "USD / barrel",
-        "methodology": "Europe Brent spot price FOB, published monthly averages. Not a real-time or futures quote."
+        "methodology": "EIA Europe Brent monthly spot averages via DataHub. Historical overlap checked.",
+        "mirror": "DataHub"
       },
       "data": {
         "monthly": [
@@ -107591,15 +107592,15 @@
           "unit": "USD / barrel"
         }
       },
-      "status": "error",
-      "fetchedAt": "2026-12-18T13:01:56Z",
-      "lastAttemptAt": "2027-01-01T21:36:50Z",
+      "status": "ok",
+      "fetchedAt": "2027-01-01T21:41:35Z",
+      "lastAttemptAt": "2027-01-01T21:41:00Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "eia",
         "provider": "EIA",
         "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
-        "downloadUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+        "downloadUrl": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-monthly.csv",
         "observation": {
           "period": "2026-11",
           "marketYear": null,
@@ -107607,19 +107608,19 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2027-01-01T21:36:50Z",
-          "retrieval": "failed",
-          "format": "unknown",
-          "semantic": "unknown",
-          "reason": "retrieval_failed"
+          "checkedAt": "2027-01-01T21:41:00Z",
+          "retrieval": "ok",
+          "format": "passed",
+          "semantic": "passed",
+          "reason": null
         },
         "accepted": {
-          "fetchedAt": "2026-12-18T13:01:56Z",
+          "fetchedAt": "2027-01-01T21:41:35Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
         },
-        "cache": "retained-retrieval",
+        "cache": "unchanged",
         "version": {
           "contentHash": "89c6c8f29f2ad7bb9e71828b6f94e5d90f2ec70b174893bd04ab29b7e9307e5e",
           "observationId": null,
@@ -107628,7 +107629,7 @@
         "extensions": {
           "derived": {
             "methodVersion": "monthly-change/v1",
-            "calculatedAt": "2026-12-18T13:01:56Z",
+            "calculatedAt": "2027-01-01T21:41:35Z",
             "inputs": [
               {
                 "datasetId": "eia",
@@ -107638,12 +107639,10 @@
                 "revisionId": null
               }
             ],
-            "eligibility": "insufficient"
+            "eligibility": "eligible"
           }
         }
-      },
-      "error": "OSError: EIA HTML: HTTP Error 403: Forbidden; FRED CSV: The read operation timed out; EIA XLS: HTTP Error 403: Forbidden",
-      "failureKind": "retrieval"
+      }
     }
   },
   "cornPilot": {
@@ -107723,8 +107722,8 @@
           "period": "2025"
         },
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "cornProduction",
@@ -107738,14 +107737,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109028,8 +109027,8 @@
           "period": "2026-11-29"
         },
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "cornProgress",
@@ -109043,14 +109042,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109184,10 +109183,10 @@
             "surfaceWetness": 0.76
           }
         ],
-        "rawHash": "7ef80c5e6ad190c2c6b2534df2f065f32424e2985c9c99542e54aff72f7c990c",
+        "rawHash": "f072797d5b5aae11b1d59887ec30cadc934cedf1bc1319ba4342e23938e6b8e2",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-IA",
@@ -109201,14 +109200,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109338,10 +109337,10 @@
             "surfaceWetness": 0.64
           }
         ],
-        "rawHash": "0c32bca242aa4049ea208df3e24fbe83a57ccc6b946f4d5319761d3e9ce2c932",
+        "rawHash": "a7fb4868221e15e08a41f0d23f3497809f97dc6aa630aed880a46959231892c7",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-IL",
@@ -109355,14 +109354,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109492,10 +109491,10 @@
             "surfaceWetness": 0.49
           }
         ],
-        "rawHash": "3417c9c5786ba09944f317655fed33334f0f527201421c704199e23169ec1cfd",
+        "rawHash": "e7f4d4224d9a126cb8bb5f3ebc31a51298dd283dd28662dcee1d0898da9a1f70",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-NE",
@@ -109509,14 +109508,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109646,10 +109645,10 @@
             "surfaceWetness": 0.6
           }
         ],
-        "rawHash": "f4443093f661a11f9ff16a9c8b3c97f6fc5b6f46ba04af749dbb18f5a6c5a521",
+        "rawHash": "8da9e5bf1f6cd69e3b5cc8aba46bbfc8a476634a83626fe1731848486052c2d2",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-MN",
@@ -109663,14 +109662,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109800,10 +109799,10 @@
             "surfaceWetness": 0.72
           }
         ],
-        "rawHash": "e8422ca636de859fbd07f139be3587797665a569fe4919f37f8bab39ace7926a",
+        "rawHash": "5ffa4efdb929c7ad2ef585434f20ba773f2e27798d2d77ee92ed23735b223e53",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-IN",
@@ -109817,14 +109816,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109954,10 +109953,10 @@
             "surfaceWetness": 0.54
           }
         ],
-        "rawHash": "c13965228cfcb07bbc2544b6adc2e7bc67821af1e3bb6db043420a56486f4308",
+        "rawHash": "29fe852a045f003ee3b4dfbb9b4fff76f56c6a3cff67588df8dbb3e29df08327",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-SD",
@@ -109971,14 +109970,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -110108,10 +110107,10 @@
             "surfaceWetness": 0.57
           }
         ],
-        "rawHash": "fad37307b9b1d93fbf18c4ccec49d6855b398789874e0c5b5baf01460388647b",
+        "rawHash": "81f6217d6ed8bf6e5cdcfa0924e71c08ff334378561aef1049a379c9db18b058",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-KS",
@@ -110125,14 +110124,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -110262,10 +110261,10 @@
             "surfaceWetness": 0.79
           }
         ],
-        "rawHash": "9a5abef8b6e1970eb893f0f43f01028f5aee48b7fc07e3be50041d6836bf5059",
+        "rawHash": "114f77af5fcff1713263e3adf04b499c77f442138cb79ed0a1c2035709ea1e46",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-OH",
@@ -110279,14 +110278,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -110416,10 +110415,10 @@
             "surfaceWetness": 0.63
           }
         ],
-        "rawHash": "9cd4dcf9250ed2500f60d85a9bd1e84d6a9a9ed832fcb3f9e46a5d6c9cdbbdd2",
+        "rawHash": "ddc027e007ea5a8e617670028455ad5be18559ee9556b98bdff10ece1075e2b9",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-MO",
@@ -110433,14 +110432,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -110570,10 +110569,10 @@
             "surfaceWetness": 0.56
           }
         ],
-        "rawHash": "4e624c23de96bf5bc484db2bcdbe098c7a892daa1fb7255a8713161e367a5f62",
+        "rawHash": "fcb443b9a472be2a6f4660e27cdbefd1b69ce33cf9fda54b288c76ac77462628",
         "status": "ok",
-        "fetchedAt": "2027-01-01T21:37:35Z",
-        "lastAttemptAt": "2027-01-01T21:37:35Z",
+        "fetchedAt": "2027-01-01T21:41:46Z",
+        "lastAttemptAt": "2027-01-01T21:41:46Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-WI",
@@ -110587,14 +110586,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2027-01-01T21:37:35Z",
+            "checkedAt": "2027-01-01T21:41:46Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2027-01-01T21:37:35Z",
+            "fetchedAt": "2027-01-01T21:41:46Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
