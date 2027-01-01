@@ -1,42 +1,51 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:03:30Z",
+  "generatedAt": "2027-01-01T21:37:31Z",
   "maps": {
     "shortTerm": {
       "period": "2026-12-11",
-      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=spaST&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-12-11&SELECTED_TIMESCALE=01",
       "layer": "spaST",
       "title": "SPI ERA5 Short Term (1 month)",
-      "periodBasis": "wms-service-example",
+      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=spaST&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-12-11&SELECTED_TIMESCALE=01",
+      "archiveUrl": "https://drought.emergency.copernicus.eu/data/Drought_Observatories_datasets/GDO_ERA5_Standardized_Precipitation_Index_SPI1/ver2-0-0/spa01_m_gdo_20260101_20261211_t.zip",
+      "member": "spa01_m_gdo_20261211_t_200_z01.tif",
+      "sha256": "894a02abd41ff8ce7ac91e50fb3e9a2beac5c206e139389745de5329ce7923e6",
+      "periodBasis": "gdo-dated-geotiff",
       "downloaded": true,
       "imageParsed": true,
-      "periodVerified": false,
-      "availablePeriodVerified": false,
-      "productPeriodVerified": false
+      "availablePeriodVerified": true,
+      "productPeriodVerified": true,
+      "periodVerified": true
     },
     "longTerm": {
       "period": "2026-11-01",
-      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=spaLT&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-11-01&SELECTED_TIMESCALE=06",
       "layer": "spaLT",
       "title": "SPI ERA5 Long Term (6 months)",
-      "periodBasis": "wms-service-example",
+      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=spaLT&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-11-01&SELECTED_TIMESCALE=06",
+      "archiveUrl": "https://drought.emergency.copernicus.eu/data/Drought_Observatories_datasets/GDO_ERA5_Standardized_Precipitation_Index_SPI6/ver2-0-0/spa06_m_gdo_20260101_20261101_m.zip",
+      "member": "spa06_m_gdo_20261101_m_200_z01.tif",
+      "sha256": "63c943ebf96045b0f3c8a11e07798757701051bd14cff185f35a28d26008d5fa",
+      "periodBasis": "gdo-dated-geotiff",
       "downloaded": true,
       "imageParsed": true,
-      "periodVerified": false,
-      "availablePeriodVerified": false,
-      "productPeriodVerified": false
+      "availablePeriodVerified": true,
+      "productPeriodVerified": true,
+      "periodVerified": true
     },
     "impactRisk": {
       "period": "2026-12-01",
-      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=rdria&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-12-01",
       "layer": "rdria",
       "title": "Risk of Drought Impact for Agriculture",
-      "periodBasis": "wms-service-example",
+      "url": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=rdria&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=1440&HEIGHT=720&STYLE=&FORMAT=image%2Fpng&TIME=2026-12-01",
+      "archiveUrl": "https://drought.emergency.copernicus.eu/data/Drought_Observatories_datasets/GDO_Risk_of_Drought_Impacts_for_Agriculture/ver4-0-1/rdria_m_gdo_20260101_20261201_t.zip",
+      "member": "rdria_m_gdo_20261201_t_401_z01.tif",
+      "sha256": "5455e4de79dfa241098d9dae0cc5c33786558da128e07fadcb885f494df77f23",
+      "periodBasis": "gdo-dated-geotiff",
       "downloaded": true,
       "imageParsed": true,
-      "periodVerified": false,
-      "availablePeriodVerified": false,
-      "productPeriodVerified": false
+      "availablePeriodVerified": true,
+      "productPeriodVerified": true,
+      "periodVerified": true
     }
   },
   "points": {
@@ -58,7 +67,7 @@
     "france": {
       "shortTerm": "near-normal",
       "longTerm": "moderately-dry",
-      "impactRisk": "no-hotspot"
+      "impactRisk": "no-data"
     },
     "germany": {
       "shortTerm": "near-normal",
@@ -111,7 +120,7 @@
       "impactRisk": "no-hotspot"
     },
     "australia": {
-      "shortTerm": "moderately-dry",
+      "shortTerm": "severely-dry",
       "longTerm": "near-normal",
       "impactRisk": "no-hotspot"
     },
@@ -122,20 +131,19 @@
     }
   },
   "status": "ok",
-  "fetchedAt": "2027-01-01T21:03:30Z",
-  "lastAttemptAt": "2027-01-01T21:03:30Z",
+  "fetchedAt": "2027-01-01T21:37:31Z",
+  "lastAttemptAt": "2027-01-01T21:37:31Z",
   "source": {
     "name": "Copernicus Emergency Management Service / Global Drought Observatory",
     "url": "https://drought.emergency.copernicus.eu/tumbo/gdo/map/",
     "serviceUrl": "https://drought.emergency.copernicus.eu/data/wms-service",
     "license": "European Union, Copernicus CEMS; see provider terms"
   },
-  "periodVerified": false,
+  "periodVerified": true,
   "periodVerification": {
-    "checkedAt": "2027-01-01T21:03:32Z",
-    "sourceUrl": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.1.1",
-    "reason": "availability-metadata-invalid",
-    "error": "GDO interval end does not align with its advertised timestep"
+    "checkedAt": "2027-01-01T21:37:31.415413+00:00",
+    "sourceUrl": "https://drought.emergency.copernicus.eu/data/Drought_Observatories_datasets/GDO_ERA5_Standardized_Precipitation_Index_SPI1/ver2-0-0/spa01_m_gdo_20260101_20261211_t.zip",
+    "reason": "dated-archive-member"
   },
   "metadata": {
     "contractVersion": 1,
@@ -150,30 +158,29 @@
       "publishedAt": null
     },
     "attempt": {
-      "checkedAt": "2027-01-01T21:03:30Z",
+      "checkedAt": "2027-01-01T21:37:31Z",
       "retrieval": "ok",
       "format": "passed",
       "semantic": "passed",
       "reason": null
     },
     "accepted": {
-      "fetchedAt": "2027-01-01T21:03:30Z",
+      "fetchedAt": "2027-01-01T21:37:31Z",
       "format": "passed",
       "semantic": "passed",
-      "period": "unverified"
+      "period": "verified"
     },
-    "cache": "unchanged",
+    "cache": "new",
     "version": {
-      "contentHash": "02dbf5482ed0121c2f2f2cd3230c8f8624c898622b8da0e88812094d2dd9a6c3",
+      "contentHash": "572501268c7516210b221bffde41e290223314f7d677e6c73f0b75a2a0750307",
       "observationId": null,
       "revisionId": null
     },
     "extensions": {
       "periodVerification": {
-        "checkedAt": "2027-01-01T21:03:32Z",
-        "sourceUrl": "https://drought.emergency.copernicus.eu/api/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.1.1",
-        "reason": "availability-metadata-invalid",
-        "error": "GDO interval end does not align with its advertised timestep"
+        "checkedAt": "2027-01-01T21:37:31.415413+00:00",
+        "sourceUrl": "https://drought.emergency.copernicus.eu/data/Drought_Observatories_datasets/GDO_ERA5_Standardized_Precipitation_Index_SPI1/ver2-0-0/spa01_m_gdo_20260101_20261211_t.zip",
+        "reason": "dated-archive-member"
       }
     }
   }
