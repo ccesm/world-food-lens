@@ -14,7 +14,7 @@ import math
 import posixpath
 import re
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 import xml.etree.ElementTree as ET
 import zipfile
@@ -261,8 +261,10 @@ def fetch_eia():
     url = EIA_URL
     try:
         content = download(url)
-    except HTTPError as exc:
-        if exc.code != 403:
+    except (URLError, TimeoutError) as exc:
+        # urllib may wrap connect timeouts, while response.read raises directly.
+        if not (isinstance(exc, HTTPError) and exc.code == 403 or
+                isinstance(exc, TimeoutError) or isinstance(getattr(exc, "reason", None), TimeoutError)):
             raise
         url = EIA_FRED_URL
         data = parse_fred_brent(download(url))

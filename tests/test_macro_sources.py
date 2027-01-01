@@ -64,15 +64,20 @@ class MacroTests(unittest.TestCase):
         data = parse_fao("2014-2016=100\nDate,Food Price Index\n2026-06,100\n2026-08,110",AS_OF)
         self.assertIsNone(data["headline"]["momPct"])
 
-    def test_eia_403_uses_only_named_monthly_series(self):
+    def test_eia_403_or_timeout_uses_only_named_monthly_series(self):
         from unittest.mock import patch
-        from urllib.error import HTTPError
+        from urllib.error import HTTPError, URLError
         from macro_sources import fetch_eia, EIA_URL, EIA_FRED_URL, parse_fred_brent
         csv_data = b"observation_date,MCOILBRENTEU\n2026-07-01,80\n2026-08-01,90\n"
-        with patch("macro_sources.download", side_effect=[HTTPError(EIA_URL, 403, "", {}, None), csv_data]):
-            result = fetch_eia()
-        self.assertEqual(result["source"]["downloadUrl"], EIA_FRED_URL)
-        self.assertEqual(result["data"]["headline"]["momPct"], 12.5)
+        for error in (HTTPError(EIA_URL, 403, "", {}, None), TimeoutError(), URLError(TimeoutError())):
+            with self.subTest(error=error), patch("macro_sources.download", side_effect=[error, csv_data]):
+                result = fetch_eia()
+                self.assertEqual(result["source"]["downloadUrl"], EIA_FRED_URL)
+                self.assertEqual(result["data"]["headline"]["momPct"], 12.5)
+        with patch("macro_sources.download", side_effect=HTTPError(EIA_URL, 404, "", {}, None)) as fetch:
+            with self.assertRaises(HTTPError):
+                fetch_eia()
+            fetch.assert_called_once_with(EIA_URL)
         for bad in (csv_data.replace(b"MCOIL", b"DCOIL"), csv_data.replace(b"08-01", b"08-02"),
                     csv_data.replace(b",90", b",NA"), csv_data + b"2026-08-01,91\n"):
             with self.assertRaises(ValueError):
