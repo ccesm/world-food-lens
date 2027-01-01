@@ -47,6 +47,9 @@ jobs:
           cache-dependency-path: scripts/corn_spatial_requirements.txt
       - run: npm ci
       - run: npm test
+      - name: Install optional official workbook and raster readers
+        continue-on-error: true
+        run: python -m pip install xlrd==2.0.2 rasterio==1.4.3
       - name: Download official data (retain good cache on source failure)
         id: refresh
         continue-on-error: true

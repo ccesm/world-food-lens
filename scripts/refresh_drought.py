@@ -315,7 +315,8 @@ if __name__ == "__main__":
     if previous and previous.get("schemaVersion") != 1:
         raise ValueError("Invalid prior drought cache")
     points = json.loads(POINTS.read_text())
-    result = refresh(previous, points)
+    from gdo_archive import collect
+    result = refresh(previous, points, fetcher=lambda pts: collect(pts, LAYERS, map_url))
     write_cache(PATH, result)
     print("gdo", result["status"], result.get("error", ""))
     raise SystemExit(int(result["status"] != "ok"))
