@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:44:34Z",
+  "generatedAt": "2027-01-01T15:10:23Z",
   "sources": {
     "usda": {
       "source": {
@@ -94896,8 +94896,8 @@
       },
       "refreshKind": "unchanged",
       "status": "ok",
-      "fetchedAt": "2026-12-31T14:44:38Z",
-      "lastAttemptAt": "2026-12-31T14:44:34Z",
+      "fetchedAt": "2027-01-01T15:10:28Z",
+      "lastAttemptAt": "2027-01-01T15:10:23Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "usda",
@@ -94911,14 +94911,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-31T14:44:34Z",
+          "checkedAt": "2027-01-01T15:10:23Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2026-12-31T14:44:38Z",
+          "fetchedAt": "2027-01-01T15:10:28Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -95318,7 +95318,7 @@
           },
           "derived": {
             "methodVersion": "stock-to-use/v1",
-            "calculatedAt": "2026-12-31T14:44:38Z",
+            "calculatedAt": "2027-01-01T15:10:28Z",
             "inputs": [
               {
                 "datasetId": "usda",
@@ -97125,8 +97125,8 @@
         }
       },
       "status": "ok",
-      "fetchedAt": "2026-12-31T14:44:34Z",
-      "lastAttemptAt": "2026-12-31T14:44:34Z",
+      "fetchedAt": "2027-01-01T15:10:24Z",
+      "lastAttemptAt": "2027-01-01T15:10:23Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "fao",
@@ -97140,14 +97140,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-31T14:44:34Z",
+          "checkedAt": "2027-01-01T15:10:23Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2026-12-31T14:44:34Z",
+          "fetchedAt": "2027-01-01T15:10:24Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -97161,7 +97161,7 @@
         "extensions": {
           "derived": {
             "methodVersion": "monthly-change/v1",
-            "calculatedAt": "2026-12-31T14:44:34Z",
+            "calculatedAt": "2027-01-01T15:10:24Z",
             "inputs": [
               {
                 "datasetId": "fao",
@@ -98282,8 +98282,8 @@
         "advisoryUrl": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
       },
       "status": "ok",
-      "fetchedAt": "2026-12-31T14:44:35Z",
-      "lastAttemptAt": "2026-12-31T14:44:34Z",
+      "fetchedAt": "2027-01-01T15:10:24Z",
+      "lastAttemptAt": "2027-01-01T15:10:23Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "noaa",
@@ -98297,14 +98297,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-31T14:44:34Z",
+          "checkedAt": "2027-01-01T15:10:23Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2026-12-31T14:44:35Z",
+          "fetchedAt": "2027-01-01T15:10:24Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -105621,8 +105621,8 @@
         ]
       },
       "status": "ok",
-      "fetchedAt": "2026-12-31T14:44:34Z",
-      "lastAttemptAt": "2026-12-31T14:44:34Z",
+      "fetchedAt": "2027-01-01T15:10:24Z",
+      "lastAttemptAt": "2027-01-01T15:10:23Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "worldBank",
@@ -105636,14 +105636,14 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-31T14:44:34Z",
+          "checkedAt": "2027-01-01T15:10:23Z",
           "retrieval": "ok",
           "format": "passed",
           "semantic": "passed",
           "reason": null
         },
         "accepted": {
-          "fetchedAt": "2026-12-31T14:44:34Z",
+          "fetchedAt": "2027-01-01T15:10:24Z",
           "format": "passed",
           "semantic": "passed",
           "period": "verified"
@@ -105657,7 +105657,7 @@
         "extensions": {
           "derived": {
             "methodVersion": "monthly-change/v1",
-            "calculatedAt": "2026-12-31T14:44:34Z",
+            "calculatedAt": "2027-01-01T15:10:24Z",
             "inputs": [
               {
                 "datasetId": "worldBank",
@@ -107593,7 +107593,7 @@
       },
       "status": "error",
       "fetchedAt": "2026-12-18T13:01:56Z",
-      "lastAttemptAt": "2026-12-31T14:44:34Z",
+      "lastAttemptAt": "2027-01-01T15:10:23Z",
       "metadata": {
         "contractVersion": 1,
         "datasetId": "eia",
@@ -107607,7 +107607,7 @@
           "publishedAt": null
         },
         "attempt": {
-          "checkedAt": "2026-12-31T14:44:34Z",
+          "checkedAt": "2027-01-01T15:10:23Z",
           "retrieval": "failed",
           "format": "unknown",
           "semantic": "unknown",
@@ -107723,8 +107723,8 @@
           "period": "2025"
         },
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "cornProduction",
@@ -107738,14 +107738,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109028,8 +109028,8 @@
           "period": "2026-11-29"
         },
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "cornProgress",
@@ -109043,14 +109043,14 @@
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
@@ -109069,16 +109069,8 @@
     },
     "weather": {
       "IA": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=42&longitude=-93.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=42&longitude=-93.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 3.98,
-            "min": -4.39,
-            "rain": 0.0,
-            "rootWetness": 0.73,
-            "surfaceWetness": 0.71
-          },
           {
             "date": "2026-12-15",
             "max": -1.95,
@@ -109182,40 +109174,48 @@
             "rain": 0.15,
             "rootWetness": 0.73,
             "surfaceWetness": 0.76
+          },
+          {
+            "date": "2026-12-28",
+            "max": 0.25,
+            "min": -3.37,
+            "rain": 0.25,
+            "rootWetness": 0.73,
+            "surfaceWetness": 0.76
           }
         ],
-        "rawHash": "84d6d106874687a7f80b7995665001adcac1b5ebbb102f1e9dd6572718844e00",
+        "rawHash": "da456c0786405ee5ba899ca28b878399b13ab739c3c4c6e193cb5e0665e51440",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-IA",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=42&longitude=-93.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=42&longitude=-93.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=42&longitude=-93.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=42&longitude=-93.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "70b3605f0029f2b7376f3d0a01d6f0c7eab5e1e2be4bbbef8b7ec554873a448f",
+            "contentHash": "c80bcaf7e7a759f536ca139d0eb58e49c4b2f9b3e39f04d2b631d182c99796e1",
             "observationId": null,
             "revisionId": null
           },
@@ -109223,16 +109223,8 @@
         }
       },
       "IL": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-89&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-89&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 2.37,
-            "min": -1.41,
-            "rain": 6.09,
-            "rootWetness": 0.62,
-            "surfaceWetness": 0.62
-          },
           {
             "date": "2026-12-15",
             "max": -0.06,
@@ -109336,40 +109328,48 @@
             "rain": 0.05,
             "rootWetness": 0.64,
             "surfaceWetness": 0.65
+          },
+          {
+            "date": "2026-12-28",
+            "max": 5.81,
+            "min": -3.28,
+            "rain": 0.0,
+            "rootWetness": 0.64,
+            "surfaceWetness": 0.64
           }
         ],
-        "rawHash": "a9f46345606b78b683694c6d2cbf38316ad11501b8aa5edbf9233137fc469c36",
+        "rawHash": "a908ffa57d8f314666e43f73907b0e4f2463d8a2543695c782ee834b0f47345c",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-IL",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-89&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-89&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-89&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-89&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "c59c75852552897d9dec63f50feb71f78918fd01895f4c978450c665bc0e95ad",
+            "contentHash": "2d2560e421c31af70a392e6abf84afa89c9866aa0107833109605e2c9683fcce",
             "observationId": null,
             "revisionId": null
           },
@@ -109377,16 +109377,8 @@
         }
       },
       "NE": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=41&longitude=-98&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=41&longitude=-98&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 4.75,
-            "min": -3.87,
-            "rain": 0.03,
-            "rootWetness": 0.49,
-            "surfaceWetness": 0.45
-          },
           {
             "date": "2026-12-15",
             "max": 4.87,
@@ -109490,40 +109482,48 @@
             "rain": 0.0,
             "rootWetness": 0.49,
             "surfaceWetness": 0.49
+          },
+          {
+            "date": "2026-12-28",
+            "max": 8.5,
+            "min": -1.02,
+            "rain": 0.42,
+            "rootWetness": 0.49,
+            "surfaceWetness": 0.49
           }
         ],
-        "rawHash": "beea18f8150c426c8206ea0447b1a805185f463068d0abaeb7c581b905d9db13",
+        "rawHash": "ae05bc9ce21737fef678727cd4f01be7d52488c4e0de2c1fdc13939b85d05047",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-NE",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=41&longitude=-98&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=41&longitude=-98&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=41&longitude=-98&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=41&longitude=-98&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "fd13bf264c628a04ef5abb1f0dcfdd6a3a0a7882b04a13a12267ff4b08d7e887",
+            "contentHash": "17a281f3773b1969a03850b17a5185a77a653c63a03eaec47c35192b4f8aa7d6",
             "observationId": null,
             "revisionId": null
           },
@@ -109531,16 +109531,8 @@
         }
       },
       "MN": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-95&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-95&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": -0.17,
-            "min": -6.06,
-            "rain": 0.0,
-            "rootWetness": 0.56,
-            "surfaceWetness": 0.55
-          },
           {
             "date": "2026-12-15",
             "max": -4.2,
@@ -109644,40 +109636,48 @@
             "rain": 0.0,
             "rootWetness": 0.57,
             "surfaceWetness": 0.59
+          },
+          {
+            "date": "2026-12-28",
+            "max": 4.39,
+            "min": -0.6,
+            "rain": 0.56,
+            "rootWetness": 0.57,
+            "surfaceWetness": 0.6
           }
         ],
-        "rawHash": "1ca3696b4c9465d1185b58e7f115cf3a623b57909ec2e9d21dbd286400250e0d",
+        "rawHash": "c188442ec93af8d2a813732ad340ed7d42a32ccb8008b261b2c276fcde7dd1b1",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-MN",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-95&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-95&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-95&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-95&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "9aa6aae9bc1609f4836a9b73dcb7dba0cc214c13dc2fa481173f83fac461d23f",
+            "contentHash": "1b4b4739abdc7e88dfbbb317fac7e22f267cbab55bdd678fe45abddcaf60b0b4",
             "observationId": null,
             "revisionId": null
           },
@@ -109685,16 +109685,8 @@
         }
       },
       "IN": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40&longitude=-86&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40&longitude=-86&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 5.38,
-            "min": -0.23,
-            "rain": 22.83,
-            "rootWetness": 0.66,
-            "surfaceWetness": 0.71
-          },
           {
             "date": "2026-12-15",
             "max": 1.08,
@@ -109798,40 +109790,48 @@
             "rain": 5.9,
             "rootWetness": 0.7,
             "surfaceWetness": 0.71
+          },
+          {
+            "date": "2026-12-28",
+            "max": 4.54,
+            "min": -2.89,
+            "rain": 0.05,
+            "rootWetness": 0.71,
+            "surfaceWetness": 0.72
           }
         ],
-        "rawHash": "64acc2bd247e26e943b7355cc2977c3ace443f89198c3be45a0e87f2154a837e",
+        "rawHash": "ede8780a81bf13728d6ca3c7cff4a17ba421239a9e295533c2ace924ede7fcd4",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-IN",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40&longitude=-86&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40&longitude=-86&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40&longitude=-86&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40&longitude=-86&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "b312d4c164f5870e4c750bad349c8f4746491dd02319e43347cd5b0802cb96b3",
+            "contentHash": "a042a0f66f431b270a7b7219d48871e7c9b81e90c7a1228db2f5f84695ddb6e3",
             "observationId": null,
             "revisionId": null
           },
@@ -109839,16 +109839,8 @@
         }
       },
       "SD": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-97.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-97.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 0.35,
-            "min": -4.63,
-            "rain": 0.0,
-            "rootWetness": 0.53,
-            "surfaceWetness": 0.5
-          },
           {
             "date": "2026-12-15",
             "max": -2.18,
@@ -109952,40 +109944,48 @@
             "rain": 0.0,
             "rootWetness": 0.53,
             "surfaceWetness": 0.54
+          },
+          {
+            "date": "2026-12-28",
+            "max": 4.29,
+            "min": -1.82,
+            "rain": 0.21,
+            "rootWetness": 0.53,
+            "surfaceWetness": 0.54
           }
         ],
-        "rawHash": "a050f26ef08346fa0d788deb6dd206f485f424d77f0fe5972a391fcebf290ed0",
+        "rawHash": "e468779ad8058993af2ce4535bc987ac53558a1e047f6c52919603bbce9e59d6",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-SD",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-97.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-97.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-97.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=44&longitude=-97.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "2229e0927b99bf4a50dfe06f51925fb3b35223e6cbb32f4a99fc4c8f2e89eba2",
+            "contentHash": "13c30457366a1530bdc29242f441e1f7ded01510512c56a6050e414d09be81a0",
             "observationId": null,
             "revisionId": null
           },
@@ -109993,16 +109993,8 @@
         }
       },
       "KS": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-98&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-98&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 6.12,
-            "min": -4.27,
-            "rain": 0.0,
-            "rootWetness": 0.55,
-            "surfaceWetness": 0.49
-          },
           {
             "date": "2026-12-15",
             "max": 7.25,
@@ -110106,40 +110098,48 @@
             "rain": 0.0,
             "rootWetness": 0.56,
             "surfaceWetness": 0.58
+          },
+          {
+            "date": "2026-12-28",
+            "max": 9.07,
+            "min": -0.68,
+            "rain": 0.0,
+            "rootWetness": 0.56,
+            "surfaceWetness": 0.57
           }
         ],
-        "rawHash": "7c12a9209f3afe02594c8885c8446e96966e10541ea407ae342aad3784549f25",
+        "rawHash": "1a433609ce6cc6091d64cb59be172cc7bff384d60cec0a88373e5497336f1bf9",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-KS",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-98&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-98&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-98&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-98&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "72cf9ff4084b429027bd1389b7916b006dc4f236229f2f9bc67da9b81f6754a8",
+            "contentHash": "f405c96e36ca6723c447b0fdc9d79ee4750d8d52a1da6a6d53a3defd5dd7c6c6",
             "observationId": null,
             "revisionId": null
           },
@@ -110147,16 +110147,8 @@
         }
       },
       "OH": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-83.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-83.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 6.08,
-            "min": 1.02,
-            "rain": 25.99,
-            "rootWetness": 0.74,
-            "surfaceWetness": 0.8
-          },
           {
             "date": "2026-12-15",
             "max": 0.77,
@@ -110260,40 +110252,48 @@
             "rain": 2.06,
             "rootWetness": 0.75,
             "surfaceWetness": 0.75
+          },
+          {
+            "date": "2026-12-28",
+            "max": 3.81,
+            "min": -0.81,
+            "rain": 0.76,
+            "rootWetness": 0.75,
+            "surfaceWetness": 0.79
           }
         ],
-        "rawHash": "088f6f6e7686ff21192d440227e951368a062959ce69f07fd6484d32bf02e693",
+        "rawHash": "9a5abef8b6e1970eb893f0f43f01028f5aee48b7fc07e3be50041d6836bf5059",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-OH",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-83.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-83.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-83.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=40.5&longitude=-83.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "c8c6926e12846cc63f2986b61f7fd85d52eb95431af75bbbc203009ca5a48caa",
+            "contentHash": "7a7384038065d25cd9c345c1975ac0b4596580aa7330afb42ad967c10ae4dbf0",
             "observationId": null,
             "revisionId": null
           },
@@ -110301,16 +110301,8 @@
         }
       },
       "MO": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-92&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-92&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 4.16,
-            "min": -0.87,
-            "rain": 12.6,
-            "rootWetness": 0.67,
-            "surfaceWetness": 0.64
-          },
           {
             "date": "2026-12-15",
             "max": 0.24,
@@ -110414,40 +110406,48 @@
             "rain": 0.22,
             "rootWetness": 0.68,
             "surfaceWetness": 0.62
+          },
+          {
+            "date": "2026-12-28",
+            "max": 7.91,
+            "min": -1.56,
+            "rain": 0.0,
+            "rootWetness": 0.68,
+            "surfaceWetness": 0.63
           }
         ],
-        "rawHash": "f2c758a0007e5268341f7616251960c1b1e81b38bbf6d9d6db2fde20c85a23e5",
+        "rawHash": "459a71f7b92ba28ffe86375874174fbd162cc6a1e204d06b9494f480b206a8ae",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-MO",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-92&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-92&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-92&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=39&longitude=-92&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "1b53b1ea74f378264d251efe2de90337528269d6d0e9c9778ac9b409c883f5ed",
+            "contentHash": "9c2fed9c57cb99a18e29eb61c57655e9bad7f0660f98091035616ec99cf426d0",
             "observationId": null,
             "revisionId": null
           },
@@ -110455,16 +110455,8 @@
         }
       },
       "WI": {
-        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=43.5&longitude=-89.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=43.5&longitude=-89.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
         "days": [
-          {
-            "date": "2026-12-14",
-            "max": 2.13,
-            "min": -5.11,
-            "rain": 0.0,
-            "rootWetness": 0.47,
-            "surfaceWetness": 0.51
-          },
           {
             "date": "2026-12-15",
             "max": -0.74,
@@ -110568,40 +110560,48 @@
             "rain": 0.0,
             "rootWetness": 0.49,
             "surfaceWetness": 0.56
+          },
+          {
+            "date": "2026-12-28",
+            "max": 1.88,
+            "min": -4.36,
+            "rain": 0.0,
+            "rootWetness": 0.49,
+            "surfaceWetness": 0.56
           }
         ],
-        "rawHash": "7f85717a5179d2131adde138bd9670a6975141c817a488e28e76b917d2b4f76d",
+        "rawHash": "341f76259a8ec5300f2b62140e1c542dc4823abf3d33db8a6acb9400513a438c",
         "status": "ok",
-        "fetchedAt": "2026-12-31T14:44:51Z",
-        "lastAttemptAt": "2026-12-31T14:44:51Z",
+        "fetchedAt": "2027-01-01T15:10:41Z",
+        "lastAttemptAt": "2027-01-01T15:10:41Z",
         "metadata": {
           "contractVersion": 1,
           "datasetId": "weather/corn-WI",
           "provider": "NASA POWER",
-          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=43.5&longitude=-89.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
-          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=43.5&longitude=-89.5&start=20261214&end=20261227&format=JSON&time-standard=UTC",
+          "sourceUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=43.5&longitude=-89.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
+          "downloadUrl": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CGWETROOT%2CGWETTOP&community=AG&latitude=43.5&longitude=-89.5&start=20261215&end=20261228&format=JSON&time-standard=UTC",
           "observation": {
-            "period": "2026-12-27",
+            "period": "2026-12-28",
             "marketYear": null,
             "vintage": null,
             "publishedAt": null
           },
           "attempt": {
-            "checkedAt": "2026-12-31T14:44:51Z",
+            "checkedAt": "2027-01-01T15:10:41Z",
             "retrieval": "ok",
             "format": "passed",
             "semantic": "passed",
             "reason": null
           },
           "accepted": {
-            "fetchedAt": "2026-12-31T14:44:51Z",
+            "fetchedAt": "2027-01-01T15:10:41Z",
             "format": "passed",
             "semantic": "passed",
             "period": "verified"
           },
           "cache": "new",
           "version": {
-            "contentHash": "09af80bbbd05e7df1c5799a406b0b5c4e44e8909b6cb3d49564aa7fb76179e4d",
+            "contentHash": "5b8d21074020a8846889a0b9ac4470f328911b1f65b418bdc972005d2b9a1236",
             "observationId": null,
             "revisionId": null
           },
